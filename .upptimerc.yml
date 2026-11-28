@@ -1,6 +1,7 @@
 status-website:
   cname: status.halogen.gg
   name: Halogen Status
+  logoUrl: https://halogen.gg/favicon.svg
   introTitle: "Halogen service status"
   introMessage: "Uptime checks for the Halogen website and docs. Past incidents are listed on this page. For help, join the Discord at https://halogen.gg/discord."
   navbar:
