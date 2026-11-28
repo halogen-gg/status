@@ -1,3 +1,12 @@
+owner: halogen-gg
+repo: status
+
+sites:
+  - name: Website
+    url: https://halogen.gg
+  - name: Docs
+    url: https://docs.halogen.gg
+
 status-website:
   cname: status.halogen.gg
   name: Halogen Status
